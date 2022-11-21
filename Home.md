@@ -4,7 +4,7 @@
 
 Api Routes used to interact with the database.
 
-## Database Schema
+## [Database Schema](https://github.com/agcast01/EpicBnb/wiki/Database-Schema)
 
 Schema of the SQlite3 database.
 
