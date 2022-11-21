@@ -12,6 +12,6 @@ Schema of the SQlite3 database.
 
 Details on the app features.
 
-## Redux Store Shape
+## [Redux Store Shape](https://github.com/agcast01/EpicBnb/wiki/Redux-Store-Shape)
 
 Psudo code for the Redux store state.
