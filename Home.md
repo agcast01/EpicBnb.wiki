@@ -1,6 +1,6 @@
 # Welcome to the EpicBnb Wiki!
 
-## Api Documentation
+## [API Documentation](https://github.com/agcast01/EpicBnb/wiki/API-Documentation)
 
 Api Routes used to interact with the database.
 
