@@ -8,7 +8,7 @@ Api Routes used to interact with the database.
 
 Schema of the SQlite3 database.
 
-## Feature List
+## [Feature List](https://github.com/agcast01/EpicBnb/wiki/Feature-List)
 
 Details on the app features.
 
